@@ -44,6 +44,6 @@ npm run check
 npm test
 ```
 
-The tests use a fake Fetch implementation; they do not call a live Core instance or Stripe. The current suite contains 28 tests.
+The tests use a fake Fetch implementation; they do not call a live Core instance or Stripe. The current suite contains 29 tests.
 
 See [docs/IMPLEMENTATION_PLAN.md](docs/IMPLEMENTATION_PLAN.md) for delivery gates.
